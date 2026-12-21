@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e18">
+<meta name="description" content="Menù digitale e listino prezzi del Royal Bar a Mathi (TO).">
+<title>Royal Bar | Menù digitale</title>
+<style>
+:root{--navy:#080e18;--navy2:#111c2b;--gold:#d5b45b;--ink:#f2eee3;--muted:#b6b1a5;--paper:#090e16;--white:#111925;--line:#293342}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#172438 0%,#090e16 52%);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:linear-gradient(145deg,#050910,#142238 72%,#0b1421);color:#fff;text-align:center;padding:48px 18px 34px;border-bottom:1px solid var(--gold);box-shadow:0 12px 35px #0008;position:relative}
+header:after{content:"";display:block;width:min(180px,40%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:23px auto 0}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(2.6rem,9vw,4.4rem);letter-spacing:.11em;margin:8px 0;color:#f5e6b8;text-shadow:0 2px 18px #d5b45b30}
+.place{letter-spacing:.22em;text-transform:uppercase;color:#d4d8df;font-size:.78rem}
+.tagline{max-width:680px;margin:17px auto 0;color:#c5cbd4;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+.address{margin:15px 0 0;color:#e0c779;font-size:.9rem}
+nav{position:sticky;top:0;z-index:5;background:#0b121eeb;backdrop-filter:blur(14px);border-bottom:1px solid #6f5c2c;box-shadow:0 5px 18px #0006}
+.navinner{max-width:1050px;margin:auto;padding:10px 14px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}
+nav a{white-space:nowrap;text-decoration:none;color:#ead69b;font-size:.82rem;font-weight:650;padding:8px 12px;border:1px solid #4d432d;border-radius:20px;background:#151e2b}
+nav a:hover{background:#2b2a25;border-color:var(--gold);color:#fff0bd}
+main{max-width:900px;margin:28px auto 60px;padding:0 16px}
+.intro{text-align:center;margin:0 auto 28px;max-width:650px;color:#c2c5ca}
+section{scroll-margin-top:78px;margin:22px 0;background:linear-gradient(145deg,#121c2a,#0e1723);border:1px solid #39404a;border-radius:16px;overflow:hidden;box-shadow:0 9px 28px #0005}
+.sectionhead{padding:18px 20px 12px;border-bottom:1px solid var(--gold);background:linear-gradient(90deg,#1b2635,#121b28)}
+h2{font:700 1.18rem Georgia,serif;letter-spacing:.055em;color:#e5c875;margin:0;text-transform:uppercase}
+.sub{font-size:.8rem;color:#c1b58f;margin-top:3px}
+.items{padding:4px 20px 12px}
+.item{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-bottom:1px solid #293442;align-items:flex-start}
+.item:last-child{border-bottom:0}
+.name{font-weight:550;color:#f0eee8}
+.note{display:block;color:#aeb6c1;font-size:.82rem;font-style:italic;line-height:1.35;margin-top:1px}
+.price{font-weight:750;color:#e4c66e;white-space:nowrap;font-variant-numeric:tabular-nums}
+footer{text-align:center;background:#050910;color:#d8dce2;padding:29px 18px;font-size:.86rem;border-top:1px solid #806b35}
+footer strong{font-family:Georgia,serif;letter-spacing:.16em;color:#e4c66e}
+footer small{display:block;color:#aeb6c1;margin-top:7px}
+@media(min-width:700px){main{padding:0 24px}.items{padding-left:24px;padding-right:24px}.item{padding:11px 0}.sectionhead{padding-left:24px}}
+@media(prefers-reduced-motion:no-preference){nav a,section{transition:background .2s ease,border-color .2s ease,transform .2s ease}section:hover{border-color:#88713b}}
+</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">★ Benvenuti ★</div>
+ <h1>ROYAL BAR</h1>
+ <div class="place">Mathi · Torino</div>
+ <div class="tagline">Caffetteria · Pasticceria · Bibite · Aperitivi · Vini · Distillati</div>
+ <div class="address">Via Circonvallazione 19 · Mathi (TO)</div>
+</header>
+<nav aria-label="Categorie del menù"><div class="navinner">
+<a href="#caffetteria">Caffetteria</a><a href="#pasticceria">Pasticceria</a><a href="#bibite">Bibite</a><a href="#birre">Birre</a><a href="#aperitivi">Aperitivi</a><a href="#cocktail">Cocktail</a><a href="#vini">Vini</a><a href="#distillati">Distillati</a>
+</div></nav>
+<main>
+<p class="intro">Scopri la nostra proposta e consulta il listino prezzi aggiornato del Royal Bar.</p>
+
+<section id="caffetteria"><div class="sectionhead"><h2>Caffetteria &amp; bevande calde</h2></div><div class="items">
+<div class="item"><span class="name">Caffè normale</span><span class="price">€1,30</span></div>
+<div class="item"><span class="name">Caffè decaffeinato</span><span class="price">€1,40</span></div>
+<div class="item"><span class="name">Caffè d'orzo <span class="note">Tazzina piccola / grande</span></span><span class="price">€1,40 / €1,80</span></div>
+<div class="item"><span class="name">Caffè al ginseng <span class="note">Tazzina piccola / grande</span></span><span class="price">€1,60 / €2,20</span></div>
+<div class="item"><span class="name">Cappuccino</span><span class="price">€1,60</span></div>
+<div class="item"><span class="name">Caffè corretto</span><span class="price">€1,80</span></div>
+<div class="item"><span class="name">Marocchino con Nutella</span><span class="price">€2,00</span></div>
+<div class="item"><span class="name">Latte macchiato</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Crema al caffè <span class="note">Piccola / grande</span></span><span class="price">€2,50 / €3,50</span></div>
+<div class="item"><span class="name">Tè caldo classico</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Tè caldo al limone</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Tè cinese caldo</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Camomilla calda</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Cioccolata calda</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Cioccolata calda con panna</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Punch caldo</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">China calda</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Irish coffee</span><span class="price">€4,00</span></div>
+</div></section>
+
+<section id="pasticceria"><div class="sectionhead"><h2>Pasticceria &amp; gastronomia</h2></div><div class="items">
+<div class="item"><span class="name">Croissant e paste</span><span class="price">€1,30</span></div>
+<div class="item"><span class="name">Biscotti</span><span class="price">€1,50</span></div>
+<div class="item"><span class="name">Pizzette o focaccia bianca</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Toast</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Panini assortiti</span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Piadine</span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Focacce ripiene</span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Primi piatti surgelati</span><span class="price">€6,00</span></div>
+</div></section>
+
+<section id="bibite"><div class="sectionhead"><h2>Acque, bibite &amp; succhi</h2></div><div class="items">
+<div class="item"><span class="name">Bicchiere d'acqua</span><span class="price">€0,50</span></div>
+<div class="item"><span class="name">Acqua naturale <span class="note">0,5 L / 1,5 L</span></span><span class="price">€1,00 / €1,50</span></div>
+<div class="item"><span class="name">Acqua frizzante <span class="note">0,5 L / 1,5 L</span></span><span class="price">€1,00 / €1,50</span></div>
+<div class="item"><span class="name">Bibite in lattina <span class="note">Coca-Cola, Fanta, Sprite, Chinotto, LemonSoda</span></span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Aranciata amara (lattina)</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Tè in bottiglietta <span class="note">Pesca, limone, verde</span></span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Tè in lattina <span class="note">Pesca, limone</span></span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Bibite in bottiglietta di vetro <span class="note">Coca-Cola, tonica, LemonSoda, aranciata amara</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Acqua tonica</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Succhi di frutta <span class="note">ACE, mirtillo, ananas, mela verde, albicocca, pesca, pera</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Gatorade <span class="note">Arancia, limone</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Powerade</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Red Bull</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Spremuta</span><span class="price">€3,50</span></div>
+</div></section>
+
+<section id="birre"><div class="sectionhead"><h2>Birre</h2></div><div class="items">
+<div class="item"><span class="name">Moretti piccola</span><span class="price">€2,50</span></div><div class="item"><span class="name">Beck's</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Birra analcolica</span><span class="price">€3,00</span></div><div class="item"><span class="name">Heineken</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Moretti grande</span><span class="price">€3,50</span></div><div class="item"><span class="name">Moretti rossa</span><span class="price">€3,50</span></div>
+<div class="item"><span class="name">Corona</span><span class="price">€3,50</span></div><div class="item"><span class="name">Ceres</span><span class="price">€3,50</span></div>
+<div class="item"><span class="name">Tennent's</span><span class="price">€3,50</span></div><div class="item"><span class="name">Birra cinese</span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Ichnusa (50 cl)</span><span class="price">€4,50</span></div><div class="item"><span class="name">Menabrea (66 cl)</span><span class="price">€4,50</span></div>
+</div></section>
+
+<section id="aperitivi"><div class="sectionhead"><h2>Aperitivi &amp; Spritz</h2></div><div class="items">
+<div class="item"><span class="name">Crodino</span><span class="price">€3,00</span></div><div class="item"><span class="name">Campari soda</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Aperol soda</span><span class="price">€3,00</span></div><div class="item"><span class="name">San Bitter (rosso / bianco)</span><span class="price">€3,50</span></div>
+<div class="item"><span class="name">Bitter Campari</span><span class="price">€3,50</span></div><div class="item"><span class="name">Martini (bianco / rosso / rosé)</span><span class="price">€3,50</span></div>
+<div class="item"><span class="name">Bacardi Breezer <span class="note">Limone, arancia, ananas, pompelmo</span></span><span class="price">€3,50</span></div>
+<div class="item"><span class="name">Spritz Aperol</span><span class="price">€4,00</span></div><div class="item"><span class="name">Spritz Campari</span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Hugo Spritz <span class="note">Con sciroppo di sambuco</span></span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Aggiunta correzioni</span><span class="price">+€0,50</span></div>
+</div></section>
+
+<section id="cocktail"><div class="sectionhead"><h2>Drink &amp; cocktail</h2><div class="sub">Tutti a €6,00</div></div><div class="items">
+<div class="item"><span><span class="name">Long Island (Miami Iced Tea)</span><span class="note">Vodka, gin, rum bianco, tequila, Blue Curaçao e succo di limone</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Vodka Tonic / Vodka Lemon / Vodka RedBull</span><span class="note">Base vodka con tonica, limonata o energy drink</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Cuba Libre</span><span class="note">Rum bianco o scuro, cola e succo di lime</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Mojito</span><span class="note">Rum bianco, lime pestato, zucchero di canna, menta fresca e soda</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Caipirinha / Caipiroska</span><span class="note">Lime pestato e zucchero con cachaça o vodka (anche alla fragola)</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Long Island Iced Tea</span><span class="note">Vodka, gin, rum bianco, tequila, triple sec, succo di limone e top di cola</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Malibù ananas</span><span class="note">Malibù con succo all'ananas</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Malibù cola</span><span class="note">Malibù con Coca-Cola</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Jägerbomb</span><span class="note">Jägermeister e Red Bull</span></span><span class="price">€6,00</span></div>
+<div class="item"><span><span class="name">Jäger &amp; cola</span><span class="note">Jägermeister e Coca-Cola</span></span><span class="price">€6,00</span></div>
+</div></section>
+
+<section id="vini"><div class="sectionhead"><h2>Vini</h2><div class="sub">Calici · Rossi, bianchi &amp; bollicine</div></div><div class="items">
+<div class="item"><span class="name">Bianco fermo piccolo</span><span class="price">€2,00</span></div>
+<div class="item"><span class="name">Sangiovese</span><span class="price">€2,50</span></div><div class="item"><span class="name">Nero d'Avola</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Barbera d'Asti</span><span class="price">€2,50</span></div><div class="item"><span class="name">Dolcetto d'Alba</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Chianti</span><span class="price">€2,50</span></div><div class="item"><span class="name">Merlot</span><span class="price">€2,50</span></div>
+<div class="item"><span class="name">Bonarda dell'Oltrepò Pavese</span><span class="price">€2,50</span></div><div class="item"><span class="name">Grignolino d'Asti</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Bianco frizzante</span><span class="price">€3,00</span></div><div class="item"><span class="name">Arneis</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Vermentino Toscana</span><span class="price">€3,00</span></div><div class="item"><span class="name">Müller Thurgau</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Mionetto</span><span class="price">€3,00</span></div><div class="item"><span class="name">Prosecco</span><span class="price">€3,50</span></div>
+<div class="item"><span class="name">Borgo Molino</span><span class="price">€3,50</span></div><div class="item"><span class="name">Barbaresco</span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Nebbiolo d'Alba</span><span class="price">€4,00</span></div><div class="item"><span class="name">Mionetto Sergio</span><span class="price">€4,00</span></div>
+</div><div class="sectionhead"><h2>Vini liquorosi &amp; vin brûlé</h2></div><div class="items">
+<div class="item"><span class="name">Marsala all'uovo</span><span class="price">€3,00</span></div><div class="item"><span class="name">Vin brulé (caldo)</span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Porto</span><span class="price">€4,00</span></div><div class="item"><span class="name">Donna Fugata</span><span class="price">€4,00</span></div>
+</div><div class="sectionhead"><h2>Vini in bottiglia</h2></div><div class="items">
+<div class="item"><span class="name">Bonarda dell'Oltrepò Pavese</span><span class="price">€12,00</span></div><div class="item"><span class="name">Barbera d'Asti</span><span class="price">€12,00</span></div>
+<div class="item"><span class="name">Dolcetto d'Alba</span><span class="price">€12,00</span></div><div class="item"><span class="name">Spumante dolce</span><span class="price">€12,00</span></div>
+<div class="item"><span class="name">Arneis</span><span class="price">€15,00</span></div><div class="item"><span class="name">Müller Thurgau</span><span class="price">€15,00</span></div>
+<div class="item"><span class="name">Gavi</span><span class="price">€15,00</span></div><div class="item"><span class="name">Mionetto</span><span class="price">€15,00</span></div>
+<div class="item"><span class="name">Prosecco</span><span class="price">€20,00</span></div><div class="item"><span class="name">Mionetto Sergio</span><span class="price">€20,00</span></div>
+</div></section>
+
+<section id="distillati"><div class="sectionhead"><h2>Liquori, brandy, distillati, grappe &amp; amari</h2></div><div class="items">
+<div class="item"><span class="name">Liquori <span class="note">Pastis, Cachaça, Sambuca, Baileys Irish Cream</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Liquori premium <span class="note">Grand Marnier, Cointreau</span></span><span class="price">€5,00</span></div>
+<div class="item"><span class="name">Brandy <span class="note">Branca Stravecchio, Vecchia Romagna, Stock 84</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Cognac Courvoisier</span><span class="price">€5,00</span></div>
+<div class="item"><span class="name">Distillati <span class="note">Gordon's Gin, Genepì</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Wodka <span class="note">Liscia, melone, pesca, limone, fragola, menta, mela, kiwi</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Rum <span class="note">Bacardi Superior, Havana Club 3 Anni, Jamaica Rum, Pampero</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Whisky <span class="note">Glen Grant, Ballantine's, Chivas Regal, Jack Daniel's, Four Roses</span></span><span class="price">€5,00</span></div>
+<div class="item"><span class="name">Grappe <span class="note">Nardini, Julia, Nonnino, Bocchino, Candolini, Rosa</span></span><span class="price">€3,00</span></div>
+<div class="item"><span class="name">Grappa Nebbiolo Francoli / Riserva 3 Francoli</span><span class="price">€4,00</span></div>
+<div class="item"><span class="name">Grappa Barrique Limusin Francoli</span><span class="price">€5,00</span></div>
+<div class="item"><span class="name">Amari &amp; Digestivi <span class="note">Ramazzotti, Averna, Cynar, Rabarbaro Zucca, Jägermeister, Unicum, Amaretto di Saronno, Montenegro, San Simone, Fernet Branca, Branca Menta, Amaro Lucano, Prugna, Mirto Zedda Piras, Limoncello, Praulio, Amaro del Capo</span></span><span class="price">€3,00</span></div>
+</div></section>
+<p class="intro">Tutti i prezzi sono espressi in Euro (€). Per informazioni su allergeni e intolleranze, rivolgersi al personale di banco.</p>
+</main>
+<footer><strong>ROYAL BAR</strong><br>Via Circonvallazione 19 · Mathi (TO)<small>Grazie per essere passati a trovarci.</small></footer>
+</body></html>
